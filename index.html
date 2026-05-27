@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MHPHost - Profesjonalna Infrastruktura</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+    
+    <style>
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Inter', sans-serif; background-color: #f8f9fa; color: #212529; }
+        section { scroll-margin-top: 76px; padding: 5rem 0; border-bottom: 1px solid #dee2e6; }
+        
+        .mhp-navbar { background: rgba(255,255,255,0.95); backdrop-filter: blur(10px); border-bottom: 1px solid #dee2e6; }
+        .mhp-nav-link { font-size: 0.875rem; font-weight: 500; text-transform: uppercase; padding: 0.5rem 1rem; }
+        
+        .hero-section { height: 100vh; display: flex; flex-column: column; justify-content: center; align-items: center; text-center; bg-color: #fff; }
+        .hero-title { font-weight: 900; font-size: calc(1.625rem + 4.5vw); letter-spacing: -2px; text-transform: uppercase; }
+        .text-gradient { background: linear-gradient(90deg, #0d6efd, #0dcaf0); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        
+        .btn-mhp { border-radius: 50px; font-weight: 600; padding: 0.5rem 1.5rem; transition: transform 0.2s, box-shadow 0.2s; }
+        .btn-mhp:hover { transform: scale(1.05); }
+        .btn-mhp-lg { padding: 1rem 3rem; text-transform: uppercase; }
+        
+        .mhp-card { background: #fff; border: none; border-radius: 16px; padding: 1.5rem; box-shadow: 0 0.125rem 0.25rem rgba(0,0,0,0.075); transition: transform 0.3s, box-shadow 0.3s; }
+        .mhp-card:hover { transform: translateY(-8px); box-shadow: 0 15px 30px rgba(0,0,0,0.1) !important; }
+        .mhp-card-featured { border: 2px solid #0d6efd; padding: 2.5rem; position: relative; }
+        .card-badge { position: absolute; top: 0; start: 50%; transform: translate(-50%, -50%); }
+
+        .scroll-top-btn { position: fixed; bottom: 30px; right: 30px; z-index: 1050; width: 50px; height: 50px; border-radius: 50%; opacity: 0; visibility: hidden; transition: all 0.3s; }
+        .scroll-top-btn.show { opacity: 1; visibility: visible; }
+    </style>
+</head>
+<body id="page-top">
+
+    <nav class="navbar navbar-expand-lg mhp-navbar fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-4" href="#page-top">MHP<span class="text-primary">HOSTING</span></a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNavbar">
+                <ul class="navbar-nav mx-auto text-center">
+                    <li class="nav-item"><a class="nav-link mhp-nav-link" href="#atuty">Funkcje</a></li>
+                    <li class="nav-item"><a class="nav-link mhp-nav-link" href="#cennik">Cennik</a></li>
+                    <li class="nav-item"><a class="nav-link mhp-nav-link" href="#faq">FAQ</a></li>
+                </ul>
+                <div class="d-flex justify-content-center gap-2">
+                    <button class="btn btn-outline-secondary btn-mhp btn-sm" data-bs-toggle="modal" data-bs-target="#loginModal">
+                        <i class="fa-regular fa-user me-1"></i> Zaloguj
+                    </button>
+                    <a href="#kontakt" class="btn btn-primary btn-mhp btn-sm text-white">Napisz do nas</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-section text-center">
+        <div class="container">
+            <h1 class="hero-title mb-3">MHPHOSTING<br><span class="text-gradient">STUDIO</span></h1>
+            <p class="lead text-secondary mx-auto mb-5" style="max-width: 600px;">
+                Niezawodna infrastruktura na dyskach NVMe. Stworzona dla deweloperów, agencji i nowoczesnego biznesu.
+            </p>
+            <a href="#atuty" class="btn btn-outline-primary btn-mhp btn-mhp-lg">
+                Rozpocznij <i class="fa-solid fa-arrow-down ms-2"></i>
+            </a>
+        </div>
+    </header>
+
+  <section id="atuty" class="bg-white">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold display-6">Dlaczego warto wybrać nasz hosting?</h2>
+                <p class="text-secondary">Wszystko, czego potrzebujesz, aby Twoja strona działała szybko i bez przerw.</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="card mhp-card bg-light">
+                        <i class="fa-solid fa-bolt text-primary fs-2 mb-3"></i>
+                        <h5 class="fw-bold mb-2">Superszybkie dyski NVMe</h5>
+                        <p class="text-secondary small mb-0">Twoja strona będzie ładować się błyskawicznie. Używamy najnowocześniejszych dysków, które są do 10x szybsze niż tradycyjne rozwiązania.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="card mhp-card bg-light">
+                        <i class="fa-solid fa-shield-halved text-primary fs-2 mb-3"></i>
+                        <h5 class="fw-bold mb-2">Bezpieczeństwo i stabilność</h5>
+                        <p class="text-secondary small mb-0">Twoja strona jest u nas w 100% bezpieczna. Dbamy o ochronę przed wirusami, atakami hakerskimi oraz dbamy o stałą dostępność w sieci.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="card mhp-card bg-light">
+                        <i class="fa-solid fa-rocket text-primary fs-2 mb-3"></i>
+                        <h5 class="fw-bold mb-2">Idealny pod WordPress</h5>
+                        <p class="text-secondary small mb-0">Nasz hosting jest specjalnie zoptymalizowany pod najpopularniejszy system na świecie. Zainstalujesz go bezpiecznie i szybko jednym kliknięciem.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="card mhp-card bg-light">
+                        <i class="fa-solid fa-clock-rotate-left text-primary fs-2 mb-3"></i>
+                        <h5 class="fw-bold mb-2">Automatyczne kopie zapasowe</h5>
+                        <p class="text-secondary small mb-0">Nie musisz się o nic martwić. Codziennie robimy pełny backup Twoich plików i bazy danych, przechowując je bezpiecznie przez 14 dni.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="card mhp-card bg-light">
+                        <i class="fa-solid fa-wand-magic-sparkles text-primary fs-2 mb-3"></i>
+                        <h5 class="fw-bold mb-2">Proste zarządzanie</h5>
+                        <p class="text-secondary small mb-0">Zarządzaj swoimi domenami, kontami e-mail i bazami danych z poziomu jednego, niezwykle prostego i czytelnego panelu po polsku.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="card mhp-card bg-light">
+                        <i class="fa-solid fa-headset text-primary fs-2 mb-3"></i>
+                        <h5 class="fw-bold mb-2">Wsparcie techniczne 24/7</h5>
+                        <p class="text-secondary small mb-0">Nasi eksperci czuwają nad Twoim hostingiem przez całą dobę. Pomagamy błyskawicznie – średni czas odpowiedzi to mniej niż 15 minut!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="cennik" class="bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold display-6">Plany abonamentowe</h2>
+                <p class="text-secondary">Bez kruczków i gwiazdek. Stała cena przy odnowieniu.</p>
+            </div>
+            <div class="row g-4 align-items-center justify-content-center">
+                <div class="col-lg-4 col-md-6">
+                    <div class="card mhp-card">
+                        <h4 class="fw-bold mb-1">Start</h4>
+                        <p class="text-secondary small mb-3">Dla portfolio i wizytówek.</p>
+                        <div class="mb-4"><span class="display-6 fw-bold">19 zł</span><span class="text-secondary"> / mies.</span></div>
+                        
+                        <a href="1.html" class="btn btn-outline-primary btn-mhp w-100 mb-4">Zamów teraz</a>
+                        
+                        <ul class="list-unstyled text-secondary small mb-4">
+                            <li class="mb-2"><i class="fa-solid fa-check text-success me-2"></i> <strong>20 GB</strong> pojemności NVMe</li>
+                            <li class="mb-2"><i class="fa-solid fa-check text-success me-2"></i> Bez limitu transferu</li>
+                            <li class="mb-2"><i class="fa-solid fa-check text-success me-2"></i> Obsługa do 3 domen</li>
+                            <li class="text-muted"><i class="fa-solid fa-minus me-2"></i> Brak dostępu SSH</li>
+                        </ul>
+                        <div class="border-top pt-3 text-center">
+                            <p class="small text-muted mb-0"><i class="fa-solid fa-circle-info me-1"></i> Aktywacja natychmiastowa. Płatność miesięczna lub roczna.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="card mhp-card mhp-card-featured">
+                        <span class="badge bg-primary card-badge px-4 py-2 rounded-pill fw-medium shadow-sm">Polecany</span>
+                        <h4 class="fw-bold text-primary mb-1 text-center">Biznes PRO</h4>
+                        <p class="text-secondary small mb-3 text-center">Dla sklepów e-commerce.</p>
+                        <div class="mb-4 text-center"><span class="display-5 fw-bold text-dark">39 zł</span><span class="text-secondary"> / mies.</span></div>
+                        
+                        <a href="2.html" class="btn btn-primary btn-mhp w-100 py-3 mb-4 text-white shadow-sm">Zamów teraz</a>
+                        
+                        <ul class="list-unstyled small fw-medium text-dark mb-4">
+                            <li class="mb-2"><i class="fa-solid fa-check text-primary me-2"></i> <strong>100 GB</strong> pojemności NVMe</li>
+                            <li class="mb-2"><i class="fa-solid fa-check text-primary me-2"></i> Bez limitu transferu i domen</li>
+                            <li class="mb-2"><i class="fa-solid fa-check text-primary me-2"></i> Pełny dostęp root SSH</li>
+                        </ul>
+                        <div class="border-top pt-3 text-center border-light">
+                            <p class="small text-muted mb-0"><i class="fa-solid fa-circle-info me-1"></i> Gwarancja SLA 99.9%. W cenie darmowy certyfikat SSL Let's Encrypt.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="card mhp-card">
+                        <h4 class="fw-bold mb-1">Agencja</h4>
+                        <p class="text-secondary small mb-3">Maksymalne zasoby serwera.</p>
+                        <div class="mb-4"><span class="display-6 fw-bold">79 zł</span><span class="text-secondary"> / mies.</span></div>
+                        
+                        <a href="3.html" class="btn btn-outline-primary btn-mhp w-100 mb-4">Zamów teraz</a>
+                        
+                        <ul class="list-unstyled text-secondary small mb-4">
+                            <li class="mb-2"><i class="fa-solid fa-check text-success me-2"></i> <strong>250 GB</strong> pojemności NVMe</li>
+                            <li class="mb-2"><i class="fa-solid fa-check text-success me-2"></i> Dedykowany adres IP</li>
+                            <li class="mb-2"><i class="fa-solid fa-check text-success me-2"></i> Priorytetowy support 24/7</li>
+                            <li class="mb-0"><i class="fa-solid fa-check text-success me-2"></i> Zaawansowany Redis</li>
+                        </ul>
+                        <div class="border-top pt-3 text-center">
+                            <p class="small text-muted mb-0"><i class="fa-solid fa-circle-info me-1"></i> Opieka dedykowanego administratora i spersonalizowane środowisko.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-5 text-center">
+                <div class="d-inline-flex align-items-center bg-success bg-opacity-10 text-success px-4 py-2 rounded-pill">
+                    <i class="fa-solid fa-shield-cat fs-5 me-2"></i>
+                    <span class="fw-medium small">Kupuj bez ryzyka. <strong>30 dni</strong> na darmowe testy lub pełny zwrot pieniędzy.</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   <section id="faq" class="bg-white">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold display-6">Najczęstsze pytania</h2>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="accordion shadow-sm border border-light rounded-4 overflow-hidden" id="hostingFAQ">
+                        <div class="accordion-item border-0 border-bottom">
+                            <h2 class="accordion-header"><button class="accordion-button fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#faq-1">Jaki pakiet wybrać na sam początek?</button></h2>
+                            <div id="faq-1" class="accordion-collapse collapse show" data-bs-parent="#hostingFAQ">
+                                <div class="accordion-body text-secondary small lh-lg">Jeśli dopiero zaczynasz, tworzysz bloga lub prostą wizytówkę firmy, pakiet "Start" będzie w zupełności wystarczający. W każdej chwili możesz go łatwo powiększyć.</div>
+                            </div>
+                        </div>
+                        <div class="accordion-item border-0 border-bottom">
+                            <h2 class="accordion-header"><button class="accordion-button collapsed fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#faq-2">Czy poradzę sobie bez wiedzy informatycznej?</button></h2>
+                            <div id="faq-2" class="accordion-collapse collapse" data-bs-parent="#hostingFAQ">
+                                <div class="accordion-body text-secondary small lh-lg">Oczywiście! Nasz panel klienta jest bardzo intuicyjny, a instalacja systemu WordPress zajmuje tylko jedno kliknięcie. W razie jakichkolwiek wątpliwości nasz zespół chętnie Ci pomoże.</div>
+                            </div>
+                        </div>
+                        <div class="accordion-item border-0 border-bottom">
+                            <h2 class="accordion-header"><button class="accordion-button collapsed fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#faq-3">Kiedy moja usługa zacznie działać?</button></h2>
+                            <div id="faq-3" class="accordion-collapse collapse" data-bs-parent="#hostingFAQ">
+                                <div class="accordion-body text-secondary small lh-lg">Hosting jest aktywowany w pełni automatycznie. Oznacza to, że od razu po zaksięgowaniu płatności otrzymasz e-mail z danymi do logowania i możesz zacząć działać.</div>
+                            </div>
+                        </div>
+                        <div class="accordion-item border-0">
+                            <h2 class="accordion-header"><button class="accordion-button collapsed fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#faq-4">Czy mogę zrezygnować, jeśli coś mi się nie spodoba?</button></h2>
+                            <div id="faq-4" class="accordion-collapse collapse" data-bs-parent="#hostingFAQ">
+                                <div class="accordion-body text-secondary small lh-lg">Tak. Dajemy Ci aż 30 dni na bezstresowe przetestowanie naszych usług. Jeśli uznasz, że to nie to, zwrócimy Ci 100% wpłaconych środków bez zadawania pytań.</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="kontakt" class="bg-light">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-lg-5">
+                    <h2 class="fw-bold mb-3 display-6">Zbudujmy coś razem</h2>
+                    <p class="text-secondary mb-4">Napisz do nas, jeśli potrzebujesz niestandardowych rozwiązań lub czegokolwiek innego</p>
+                    <div class="d-flex align-items-center mb-4 p-3 bg-white shadow-sm rounded-4 border-0">
+                        <div class="bg-primary bg-opacity-10 text-primary p-3 rounded-circle me-3 fs-4"><i class="fa-solid fa-envelope"></i></div>
+                        <div><span class="d-block small text-muted text-uppercase">E-mail do BOK</span><strong class="text-dark fs-5">wsparcie@mhphosting.pl</strong></div>
+                    </div>
+                    <div class="d-flex align-items-center p-3 bg-white shadow-sm rounded-4 border-0">
+                        <div class="bg-primary bg-opacity-10 text-primary p-3 rounded-circle me-3 fs-4"><i class="fa-solid fa-phone"></i></div>
+                        <div><span class="d-block small text-muted text-uppercase">Infolinia Techniczna</span><strong class="text-dark fs-5">+48 22 555 00 11</strong></div>
+                    </div>
+                </div>
+                <div class="col-lg-7">
+                    <div class="p-4 rounded-4 shadow-sm bg-white border-0">
+                        <form action="#" onsubmit="alert('Wiadomość wysłana!'); return false;">
+                            <div class="row g-3">
+                                <div class="col-md-6"><input type="text" class="form-control bg-light border-0 py-2" placeholder="Imię i nazwisko" required></div>
+                                <div class="col-md-6"><input type="email" class="form-control bg-light border-0 py-2" placeholder="Adres e-mail" required></div>
+                                <div class="col-12">
+                                    <select class="form-select bg-light border-0 py-2">
+                                        <option selected>Pytanie o ofertę i pakiety</option>
+                                        <option>Płatność nie działa - co zrobić</option>
+                                        <option>Problem techniczny</option>
+                                    </select>
+                                </div>
+                                <div class="col-12"><textarea class="form-control bg-light border-0" rows="4" placeholder="Treść zapytania..." required></textarea></div>
+                                <div class="col-12 mt-4"><button type="submit" class="btn btn-primary btn-mhp w-100 py-3 text-uppercase text-white">Wyślij wiadomość <i class="fa-regular fa-paper-plane ms-2"></i></button></div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="modal fade" id="loginModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content rounded-4 border-0 shadow">
+                <div class="modal-header border-bottom-0 pb-0">
+                    <h5 class="modal-title fw-bold text-dark">Zaloguj się do panelu</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Zamknij"></button>
+                </div>
+                <div class="modal-body p-4">
+                        <div class="mb-3">
+                            <label class="form-label small text-secondary">Adres e-mail</label>
+                            <input type="email" class="form-control bg-light border-0 py-2" placeholder="name@example.com" required>
+                        </div>
+                        <div class="mb-4">
+                            <label class="form-label small text-secondary">Hasło</label>
+                            <input type="password" class="form-control bg-light border-0 py-2" placeholder="Twoje hasło" required>
+                        </div>
+                        <div class="d-flex justify-content-between align-items-center mb-4">
+                            <div class="form-check">
+                                <input type="checkbox" class="form-check-input" id="rememberMe">
+                                <label class="form-check-label small text-secondary" for="rememberMe">Zapamiętaj mnie</label>
+                            </div>
+                            <a href="#" class="small text-decoration-none text-primary">Zapomniałeś hasła?</a>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-mhp w-100 py-2 text-white">Zaloguj się</button>
+                    </form>
+                </div>
+                <div class="modal-footer border-top-0 justify-content-center pt-0 pb-4">
+                    <p class="small text-secondary mb-0">Nie masz jeszcze konta? <a href="#cennik" class="text-primary fw-bold text-decoration-none" data-bs-dismiss="modal">Wybierz pakiet</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-white pt-5 pb-4">
+        <div class="container text-center text-md-start">
+            <div class="row g-4 mb-4">
+                <div class="col-md-4">
+                    <h5 class="fw-bold mb-3">MHP<span class="text-primary">HOSTING</span></h5>
+                    <p class="small text-white-50">Stworzyliśmy hosting, jakiego sami chcielibyśmy używać. Szybki, stabilny i bez irytujących opłat.</p>
+                </div>
+                <div class="col-md-4 text-md-center">
+                    <h6 class="small text-uppercase mb-3">Na skróty</h6>
+                    <ul class="list-unstyled small text-white-50">
+                        <li class="mb-2"><a href="#atuty" class="text-white-50 text-decoration-none">Infrastruktura</a></li>
+                        <li class="mb-2"><a href="#cennik" class="text-white-50 text-decoration-none">Cennik usług</a></li>
+                        <li class="mb-2"><a href="#faq" class="text-white-50 text-decoration-none">Pomoc i FAQ</a></li>
+                    </ul>
+                </div>
+            <div class="border-top border-secondary pt-4 mt-2 text-center text-white-50 small d-flex flex-column flex-md-row justify-content-between align-items-center">
+                <span class="mb-2 mb-md-0">&copy; 2026 MHPHosting Studio. Wszelkie prawa zastrzeżone.</span>
+                <a href="regulamin.html" class="btn btn-outline-light btn-sm rounded-pill" style="font-size: 0.8rem;">
+                    <i class="fa-solid fa-file-contract me-1"></i> Przejdź do Regulaminu
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <a href="#page-top" id="scrollTopBtn" class="scroll-top-btn bg-primary text-white d-flex align-items-center justify-content-center text-decoration-none">
+        <i class="fa-solid fa-arrow-up"></i>
+    </a>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        const btn = document.getElementById("scrollTopBtn");
+        window.addEventListener("scroll", () => {
+            if (window.pageYOffset > 300) btn.classList.add("show");
+            else btn.classList.remove("show");
+        });
+        btn.addEventListener("click", e => {
+            e.preventDefault();
+            window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+    </script>
+</body>
+</html>

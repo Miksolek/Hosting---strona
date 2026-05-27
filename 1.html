@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pakiet Start - MHPHosting</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Inter', sans-serif; background-color: #f8f9fa; color: #212529; display: flex; flex-direction: column; min-height: 100vh; }
+        .nex-navbar { background: rgba(255,255,255,0.95); backdrop-filter: blur(10px); border-bottom: 1px solid #dee2e6; }
+        .nex-nav-link { font-size: 0.875rem; font-weight: 500; text-transform: uppercase; padding: 0.5rem 1rem; }
+        .btn-nex { border-radius: 50px; font-weight: 600; padding: 0.5rem 1.5rem; transition: transform 0.2s, box-shadow 0.2s; }
+        .btn-nex:hover { transform: scale(1.05); }
+        .page-header { padding-top: 8rem; padding-bottom: 4rem; background: linear-gradient(180deg, #fff 0%, #f8f9fa 100%); border-bottom: 1px solid #dee2e6; }
+        .spec-table th { background-color: #f1f3f5; font-weight: 600; }
+        .badge-plan { font-size: 1rem; padding: 0.5rem 1.5rem; border-radius: 50px; }
+        .feature-card { background: #fff; border: none; border-radius: 12px; padding: 1.5rem; box-shadow: 0 0.125rem 0.25rem rgba(0,0,0,0.05); height: 100%; }
+    </style>
+    
+</head>
+<body>
+    
+    <nav class="navbar navbar-expand-lg nex-navbar fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-4" href="index.html">MHP<span class="text-primary">HOSTING</span></a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNavbar">
+                <ul class="navbar-nav mx-auto text-center">
+                    <li class="nav-item"><a class="nav-link nex-nav-link" href="index.html#atuty">Funkcje</a></li>
+                    <li class="nav-item"><a class="nav-link nex-nav-link fw-bold text-primary" href="index.html#cennik">Cennik</a></li>
+                    <li class="nav-item"><a class="nav-link nex-nav-link" href="index.html#faq">FAQ</a></li>
+                </ul>
+                <div class="d-flex justify-content-center gap-2">
+                    <a href="index.html#kontakt" class="btn btn-primary btn-nex btn-sm text-white">Napisz do nas</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+    
+
+    <header class="page-header text-center">
+        <div class="container">
+            <span class="badge bg-secondary badge-plan mb-3">Plan Podstawowy</span>
+            <h1 class="fw-bold display-5 mb-2">Pakiet START</h1>
+            <p class="lead text-secondary mx-auto mb-4" style="max-width: 600px;">Idealne rozwiązanie dla prostych stron firmowych, blogów osobistych, portfolio oraz dynamicznych wizytówek.</p>
+            <div class="fs-2 fw-bold text-dark mb-4">19 zł <span class="fs-5 text-secondary fw-normal">/ miesięcznie</span></div>
+            <button class="btn btn-primary btn-nex px-5 py-3 text-white" onclick="alert('Uruchamianie procesu zamówienia pakietu START...')">Zamów ten pakiet</button>
+        </div>
+    </header>
+
+    <main class="py-5">
+        <div class="container">
+            <div class="row g-4 mb-5">
+                <div class="col-md-4">
+                    <div class="feature-card">
+                        <i class="fa-solid fa-hdd text-primary fs-3 mb-3"></i>
+                        <h5 class="fw-bold">20 GB NVMe</h5>
+                        <p class="text-secondary small mb-0">Superszybka przestrzeń dyskowa na system operacyjny, pliki strony i małe bazy danych.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-card">
+                        <i class="fa-solid fa-globe text-primary fs-3 mb-3"></i>
+                        <h5 class="fw-bold">Do 3 domen</h5>
+                        <p class="text-secondary small mb-0">Możliwość podpięcia i pełnej obsługi maksymalnie trzech niezależnych adresów WWW.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-card">
+                        <i class="fa-solid fa-infinity text-primary fs-3 mb-3"></i>
+                        <h5 class="fw-bold">Brak limitu transferu</h5>
+                        <p class="text-secondary small mb-0">Twoja strona może przyjąć dowolną liczbę odwiedzających bez obaw o dodatkowe koszty.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-4 p-4 shadow-sm border border-light">
+                <h3 class="fw-bold mb-4 text-center">Pełna specyfikacja techniczna</h3>
+                <div class="table-responsive">
+                    <table class="table table-bordered align-middle spec-table">
+                        <thead>
+                            <tr>
+                                <th style="width: 40%;">Parametr</th>
+                                <th style="width: 60%;">Wartość w pakiecie START</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td><strong>Pojemność dysku</strong></td><td>20 GB NVMe SSD</td></tr>
+                            <tr><td><strong>Liczba procesorów (CPU)</strong></td><td>1 rdzeń (100% zoptymalizowanego rdzenia)</td></tr>
+                            <tr><td><strong>Pamięć RAM</strong></td><td>1 GB RAM</td></tr>
+                            <tr><td><strong>Limit jednoczesnych procesów</strong></td><td>20</td></tr>
+                            <tr><td><strong>Darmowy certyfikat SSL</strong></td><td>Tak (AutoSSL Let's Encrypt dla każdej domeny)</td></tr>
+                            <tr><td><strong>Kopie zapasowe (Backup)</strong></td><td>Co 24 godziny, przechowywane przez 14 dni</td></tr>
+                            <tr><td><strong>Dostęp SSH / Git</strong></td><td><span class="text-danger"><i class="fa-solid fa-xmark me-2"></i> Brak dostępu</span></td></tr>
+                            <tr><td><strong>Wersje PHP</strong></td><td>Od 7.4 do 8.3 (możliwość zmiany w panelu)</td></tr>
+                            <tr><td><strong>Bazy danych MySQL</strong></td><td>Maksymalnie 3 bazy danych</td></tr>
+                            <tr><td><strong>Konta e-mail (Skrzynki)</strong></td><td>Maksymalnie 10 kont we własnej domenie</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    
+    <footer class="bg-dark text-white pt-5 pb-4 mt-auto">
+        <div class="container text-center text-md-start">
+            <div class="row g-4 mb-4">
+                <div class="col-md-6">
+                    <h5 class="fw-bold mb-3">MHP<span class="text-primary">HOSTING</span></h5>
+                    <p class="small text-white-50">Stworzyliśmy hosting, jakiego sami chcielibyśmy używać. Szybki, stabilny i bez irytujących opłat.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <h6 class="small text-uppercase mb-3">Nawigacja</h6>
+                    <ul class="list-unstyled small text-white-50">
+                        <li class="mb-2"><a href="index.html" class="text-white-50 text-decoration-none">Strona Główna</a></li>
+                        <li class="mb-2"><a href="index.html#cennik" class="text-white-50 text-decoration-none">Powrót do Cennika</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-top border-secondary pt-4 mt-2 text-center text-white-50 small">
+                &copy; 2026 MHPHosting Studio. Wszelkie prawa zastrzeżone.
+            </div>
+        </div>
+    </footer>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <a href="index.html" class="btn btn-primary text-white shadow-sm" style="position: fixed; top: 20px; left: 20px; z-index: 1050; border-radius: 50px; padding: 0.5rem 1.5rem; font-weight: 600; transition: transform 0.2s;">
+        <i class="fa-solid fa-arrow-left me-2"></i> Powrót
+    </a>
+
+</body>
+</html>
